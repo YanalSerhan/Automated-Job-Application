@@ -1,0 +1,100 @@
+{
+  "_README": "Hand-written postings exercising each filter in both directions. Titles and phrasings follow shapes seen on real boards; no real posting text is reproduced.",
+  "postings": [
+    { "case": "ideal", "expect": "pass", "expect_rule": null,
+      "title": "Junior Software Engineer", "location": "Tel Aviv, Israel", "remote": "onsite",
+      "description": "Join our backend team. Requirements: Python, SQL, 1+ years of experience or strong project work." },
+
+    { "case": "entry level with years stated", "expect": "pass", "expect_rule": null,
+      "title": "Software Engineer - New Grad", "location": "Haifa, Israel", "remote": "onsite",
+      "description": "Graduate programme. Some postings say 3+ years but this is an entry-level track." },
+
+    { "case": "no years stated", "expect": "pass", "expect_rule": null,
+      "title": "Software Developer", "location": "Herzliya, Israel", "remote": "hybrid",
+      "description": "Work on our platform in Python and C++. Strong fundamentals required." },
+
+    { "case": "remote with no restriction", "expect": "pass", "expect_rule": null,
+      "title": "Backend Engineer", "location": "Remote", "remote": "remote",
+      "description": "Fully distributed team. 2 years of experience with Python." },
+
+    { "case": "ambiguous region passes to scorer", "expect": "pass", "expect_rule": null,
+      "title": "Software Engineer", "location": "EMEA", "remote": "unknown",
+      "description": "Python backend work. 2+ years." },
+
+    { "case": "kubernetes only as nice-to-have survives", "expect": "pass", "expect_rule": null,
+      "title": "Backend Engineer", "location": "Tel Aviv, Israel", "remote": "hybrid",
+      "description": "Python and PostgreSQL. Nice to have: Kubernetes, AWS, Terraform exposure. 1-2 years." },
+
+    { "case": "senior", "expect": "reject", "expect_rule": "seniority",
+      "title": "Senior Software Engineer", "location": "Tel Aviv, Israel", "remote": "onsite",
+      "description": "5+ years of experience." },
+
+    { "case": "staff", "expect": "reject", "expect_rule": "seniority",
+      "title": "Staff Backend Engineer", "location": "Tel Aviv, Israel", "remote": "onsite",
+      "description": "Lead our platform." },
+
+    { "case": "team lead", "expect": "reject", "expect_rule": "seniority",
+      "title": "Engineering Team Lead", "location": "Haifa, Israel", "remote": "onsite",
+      "description": "Manage a team of six." },
+
+    { "case": "mobile", "expect": "reject", "expect_rule": "core_discipline",
+      "title": "iOS Developer", "location": "Tel Aviv, Israel", "remote": "hybrid",
+      "description": "Swift and UIKit. 1 year of experience." },
+
+    { "case": "embedded", "expect": "reject", "expect_rule": "core_discipline",
+      "title": "Embedded Firmware Engineer", "location": "Yokneam, Israel", "remote": "onsite",
+      "description": "C and RTOS on custom boards." },
+
+    { "case": "hardware verification", "expect": "reject", "expect_rule": "core_discipline",
+      "title": "RTL Design Verification Engineer", "location": "Haifa, Israel", "remote": "onsite",
+      "description": "SystemVerilog and UVM testbenches." },
+
+    { "case": "devops", "expect": "reject", "expect_rule": "core_discipline",
+      "title": "DevOps Engineer", "location": "Tel Aviv, Israel", "remote": "hybrid",
+      "description": "Kubernetes, Terraform, CI pipelines." },
+
+    { "case": "mlops", "expect": "reject", "expect_rule": "core_discipline",
+      "title": "MLOps Engineer", "location": "Tel Aviv, Israel", "remote": "remote",
+      "description": "Model serving and feature stores." },
+
+    { "case": "non claimable language", "expect": "reject", "expect_rule": "core_discipline",
+      "title": "Golang Backend Engineer", "location": "Tel Aviv, Israel", "remote": "hybrid",
+      "description": "Go microservices. 2 years." },
+
+    { "case": "dotnet", "expect": "reject", "expect_rule": "core_discipline",
+      "title": "C# .NET Developer", "location": "Ramat Gan, Israel", "remote": "onsite",
+      "description": "ASP.NET services." },
+
+    { "case": "non engineering", "expect": "reject", "expect_rule": "core_discipline",
+      "title": "Account Executive", "location": "Tel Aviv, Israel", "remote": "onsite",
+      "description": "Own a sales quota." },
+
+    { "case": "unrelated title", "expect": "reject", "expect_rule": "target_title",
+      "title": "Barista", "location": "Tel Aviv, Israel", "remote": "onsite",
+      "description": "Make coffee." },
+
+    { "case": "wrong country onsite", "expect": "reject", "expect_rule": "location",
+      "title": "Software Engineer", "location": "Austin, Texas", "remote": "onsite",
+      "description": "Python backend. 2 years." },
+
+    { "case": "remote restricted in location", "expect": "reject", "expect_rule": "location",
+      "title": "Software Engineer", "location": "Remote - US only", "remote": "remote",
+      "description": "Python backend." },
+
+    { "case": "remote restricted in description", "expect": "reject", "expect_rule": "remote_restriction",
+      "title": "Software Engineer", "location": "Remote", "remote": "remote",
+      "description": "Python backend. Candidates must be authorized to work in the United States." },
+
+    { "case": "too much experience", "expect": "reject", "expect_rule": "experience_years",
+      "title": "Software Engineer", "location": "Tel Aviv, Israel", "remote": "hybrid",
+      "description": "We are looking for someone with a minimum 4 years of backend experience." },
+
+    { "case": "experience range above limit", "expect": "reject", "expect_rule": "experience_years",
+      "title": "Backend Developer", "location": "Netanya, Israel", "remote": "onsite",
+      "description": "3-5 years of hands-on Python." },
+
+    { "case": "clearance", "expect": "reject", "expect_rule": "work_authorization",
+      "title": "Software Engineer", "location": "Remote", "remote": "remote",
+      "description": "Python work. An active security clearance is required." }
+  ]
+}
