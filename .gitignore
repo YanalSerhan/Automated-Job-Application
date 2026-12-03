@@ -1,0 +1,39 @@
+# ---- Secrets. Never commit. ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
+# ---- Personal data and application history. Never commit. ----
+# cv.md carries a phone number and an email address. The remote may be
+# public. If you want it versioned, move it to a PRIVATE repo and delete
+# this line deliberately, not by accident.
+cv.md
+voice.md
+data/
+out/
+applications/
+digests/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ---- Build / env ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
