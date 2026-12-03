@@ -1,0 +1,36 @@
+{
+  "jobs": [
+    {
+      "id": 4567890,
+      "internal_job_id": 1122334,
+      "title": "Software Engineer, Backend",
+      "updated_at": "2026-11-20T09:00:00-05:00",
+      "requisition_id": "REQ-204",
+      "location": { "name": "Tel Aviv, Israel" },
+      "absolute_url": "https://boards.greenhouse.io/examplecorp/jobs/4567890",
+      "departments": [ { "id": 11, "name": "Engineering" } ],
+      "offices": [ { "id": 21, "name": "Tel Aviv" } ],
+      "content": "<p>We are hiring a backend engineer.</p><p>Requirements:</p><ul><li>Python &amp; SQL</li><li>0&ndash;2 years experience</li></ul>"
+    },
+    {
+      "id": 4567891,
+      "internal_job_id": 1122335,
+      "title": "Junior ML Engineer (Remote)",
+      "updated_at": "2026-11-25T11:30:00Z",
+      "location": null,
+      "offices": [ { "id": 22, "name": "Remote - Israel" } ],
+      "absolute_url": "https://boards.greenhouse.io/examplecorp/jobs/4567891",
+      "departments": [],
+      "content": "<div>Work on model training.<br/>PyTorch required.</div>"
+    },
+    {
+      "id": 4567892,
+      "title": "Senior Staff Engineer",
+      "updated_at": "2026-10-01T08:00:00Z",
+      "location": { "name": "Hybrid - Haifa, Israel" },
+      "absolute_url": "https://boards.greenhouse.io/examplecorp/jobs/4567892",
+      "content": null
+    }
+  ],
+  "meta": { "total": 3 }
+}
