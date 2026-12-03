@@ -1,0 +1,124 @@
+{
+  "_README": [
+    "Stage 3 rule filters. Plain keywords, matched with word boundaries by",
+    "jobpipe/filters/matcher.py -- which special-cases the dangerous ones",
+    "('c' must not match C++/C#, 'r' must not match R&D, 'go' must not",
+    "match Google or Mongo). Add keywords here, never regex.",
+    "",
+    "Tier 1 of the D4 tiering lives in core_discipline_exclude: a HARD",
+    "reject, matched on the TITLE only. A description mentions every",
+    "technology in the building; a title says what the job IS.",
+    "",
+    "Over-filtering is the bigger risk than under-filtering. Run",
+    "`jobpipe score filter --stats` after the first real fetch and trim",
+    "any list that is rejecting more than its share."
+  ],
+
+  "seniority_reject": [
+    "senior", "sr", "staff", "principal", "lead", "team lead", "tech lead",
+    "manager", "head of", "director", "vp", "vice president", "chief",
+    "architect", "expert", "fellow", "distinguished"
+  ],
+
+  "entry_level_signals": [
+    "entry level", "entry-level", "junior", "jr", "new grad", "new graduate",
+    "graduate", "grad program", "no experience", "no prior experience",
+    "student", "intern", "internship", "trainee", "associate",
+    "early career", "campus"
+  ],
+
+  "target_titles": [
+    "software engineer", "software developer", "software development",
+    "backend", "back end", "frontend", "front end", "full stack", "fullstack",
+    "developer", "programmer", "engineer",
+    "machine learning", "ml engineer", "ai engineer", "deep learning",
+    "data scientist", "research engineer", "algorithm", "algorithms",
+    "computer vision", "nlp", "llm",
+    "python", "c++", "java"
+  ],
+
+  "core_discipline_exclude": {
+    "mobile": [
+      "ios", "android", "swift", "kotlin", "react native", "flutter",
+      "mobile developer", "mobile engineer", "mobile application", "xamarin"
+    ],
+    "embedded_hardware": [
+      "embedded", "firmware", "fpga", "rtl", "verilog", "systemverilog",
+      "vhdl", "uvm", "asic", "soc design", "silicon", "bring-up", "bringup",
+      "pcb", "analog", "physical design", "dft", "design verification",
+      "board design", "hardware engineer", "device driver", "bsp"
+    ],
+    "reverse_engineering": [
+      "reverse engineer", "reverse engineering", "malware analyst",
+      "malware research", "binary analysis", "exploit development",
+      "disassembly"
+    ],
+    "infrastructure": [
+      "devops", "sre", "site reliability", "platform engineer",
+      "infrastructure engineer", "cloud engineer", "cloud architect",
+      "kubernetes", "terraform", "sysadmin", "system administrator",
+      "systems administrator", "network engineer", "it support", "helpdesk"
+    ],
+    "mlops": [
+      "mlops", "ml ops", "ml platform", "ml infrastructure",
+      "machine learning operations", "model serving", "data engineer",
+      "data platform"
+    ],
+    "non_claimable_language": [
+      "golang", "go developer", "go engineer", "rust", "c#", "csharp",
+      ".net", "dotnet", "matlab", "scala developer"
+    ],
+    "non_engineering": [
+      "sales", "marketing", "recruiter", "recruiting", "talent acquisition",
+      "human resources", "customer success", "customer support",
+      "account executive", "account manager", "business development",
+      "finance", "accountant", "legal", "office manager",
+      "people operations", "technical writer", "product manager",
+      "project manager", "program manager", "scrum master",
+      "ux designer", "ui designer", "graphic designer", "manual qa",
+      "qa tester", "operations manager"
+    ]
+  },
+
+  "israel_location": [
+    "israel", "tel aviv", "telaviv", "jerusalem", "haifa", "herzliya",
+    "herzeliya", "raanana", "ra'anana", "ramat gan", "petah tikva",
+    "petach tikva", "netanya", "rehovot", "rishon lezion", "holon",
+    "bnei brak", "kfar saba", "hod hasharon", "yokneam", "yoqneam",
+    "caesarea", "modiin", "modi'in", "beer sheva", "be'er sheva",
+    "beersheba", "ashdod", "ashkelon", "nazareth", "karmiel",
+    "migdal haemek", "or yehuda", "givatayim", "airport city",
+    "tirat carmel", "nesher", "afula", "hadera", "lod", "ramla",
+    "zichron yaakov", "binyamina", "pardes hanna", "kiryat gat",
+    "kiryat shmona", "sakhnin", "umm al-fahm", "tefen", "rosh haayin",
+    "rosh ha'ayin", "yavne", "omer", "katzrin"
+  ],
+
+  "remote_signals": [
+    "remote", "work from home", "wfh", "anywhere", "fully remote",
+    "remote-first", "remote first", "distributed team", "telecommute"
+  ],
+
+  "remote_region_restrictions": [
+    "us only", "u.s. only", "usa only", "united states only",
+    "us-based only", "based in the us", "based in the united states",
+    "must reside in the united states", "must be located in the us",
+    "within the united states", "us residents only",
+    "authorized to work in the united states", "us work authorization",
+    "eu only", "europe only", "uk only", "canada only", "india only",
+    "latam only", "apac only", "germany only", "poland only"
+  ],
+
+  "ambiguous_region": [
+    "emea", "middle east", "europe", "global", "worldwide",
+    "multiple locations", "various locations", "multiple offices"
+  ],
+
+  "work_authorization_reject": [
+    "security clearance", "active clearance", "ts/sci", "top secret",
+    "secret clearance", "polygraph", "must be a us citizen",
+    "must be a u.s. citizen", "us citizenship required",
+    "u.s. citizenship required", "citizenship required",
+    "green card holder", "itar", "public trust clearance"
+  ]
+}
