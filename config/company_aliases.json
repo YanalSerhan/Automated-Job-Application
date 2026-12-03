@@ -1,0 +1,22 @@
+{
+  "_README": [
+    "Maps a company name variant to a canonical company key.",
+    "Why this file exists: the duplicate-application guard keys on company,",
+    "so 'Acme', 'Acme Ltd' and 'Acme Israel' must collapse to one key or the",
+    "pipeline will happily send three applications to one employer.",
+    "",
+    "Automatic normalization already strips legal forms (Ltd, Inc, GmbH...)",
+    "and trailing country qualifiers. This file is for the cases it cannot",
+    "safely guess: rebrands, acquisitions, abbreviations, and subsidiaries",
+    "that should be treated as one employer.",
+    "",
+    "Keys are matched case-insensitively against both the raw company name",
+    "and its auto-normalized form. Values must be an already-normalized key",
+    "(lowercase, no punctuation).",
+    "",
+    "Populate this as `jobpipe store duplicates` surfaces real collisions.",
+    "Do not guess mappings; a wrong merge hides a company you have not",
+    "applied to yet."
+  ],
+  "aliases": {}
+}
